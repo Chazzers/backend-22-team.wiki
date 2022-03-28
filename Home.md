@@ -1,5 +1,5 @@
-# Welcome to the project tech wiki!
-## About
+# Welcome to the project tech wiki for Pokemon match!
+
 This project will be used for our back-end and front-end skills. In this project has been made by Chazz and Mark as students from the Hva. The purpose of this project is to register, login and mail the user using node.js. This will be done with javascript using Mongodb and Heroku. In this wiki you can see what kind of packages have been used, the sources and things that have been done in this course. 
 
 This project is about finding a partner with the same interest in starter Pokemon. When you're about to register you can pick either Bulbasaur, Charmander or Squirtle. When logged in you can see which pokemon you picked and your name.
