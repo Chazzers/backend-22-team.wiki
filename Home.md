@@ -202,7 +202,7 @@ async function onPostLogin(req, res) {
 			port: 587,
 			secure: false, // true for 465, false for other ports
 			auth: {
-				user: process.env.MAIL, // generated ethereal user, email waarvan het verstuurd wordt
+				user: process.env.MAIL, // generated ethereal user, email waarvan het verstuurd wordt (zie env bestand voor meer info)
 				pass: process.env.NODEPASS // generated ethereal password, wachtwoord van het bovenstaande emailadres
 			},
 		})
@@ -211,15 +211,16 @@ async function onPostLogin(req, res) {
 			url = ''//heroku url
 		}
 		await transporter.sendMail({
-			from: `"Pokemon Match 🔥" <${process.env.MAIL}>`, // sender address
-			to: req.body.email, // list of receivers
-			subject: 'Welcome to Pokemon Match!', // Subject line
+			from: `"Pokemon Match 🔥" <${process.env.MAIL}>`, // adres waar het vandaan komt
+			to: req.body.email, // email van de klant
+			subject: 'Welcome to Pokemon Match!', // Titel
 			//text: 'Hello world?', // plain text body
+                        // Tekst geschreven in html
 			html: `<h1>Hello ${req.body.name}</h1>
 			<h2>Thanks for signing up!</h2>
 			<p> You can now <a href="${url}">login here!</a></p>
 			<p> Here is your login information: </p>
-			<ul>
+			<ul>//gegevens van de klant
 				<li><b> Email: </b> ${req.body.email}</li>
 				<li><b> Password: </b> ${req.body.password} </li>
 			 </ul>
