@@ -17,7 +17,7 @@ This project is about finding a partner with the same interest in starter Pokemo
 * Make a logout.
 * Changing your pokemon (once every couple of days).
 
-## Front-End
+## Front-End -> Mark
 * Check to see if the passwords are the same.
 ```javascript
 const password = document.getElementById('password')
@@ -73,7 +73,7 @@ function blur(e) {
 
 ```
 
-Webapi used: https://pokeapi.co/
+Webapi used: https://pokeapi.co/ -> Mark
 ```javascript
 const fetch = require('node-fetch')
 async function onRegister(req, res) {
@@ -271,3 +271,18 @@ async function onPostLogin(req, res) {
 ### Youtube:
 * https://www.youtube.com/watch?v=MxfxiR8TVNU&ab_channel=JonnyKalambay
 * https://www.youtube.com/watch?v=-RCnNyD0L-s&ab_channel=WebDevSimplified
+
+### List of things we have done
+## Chazz
+- Helmet
+- Register (separate files)
+- Login (separate files)
+- Creating the linter
+- Cleaning up App.js
+
+## Mark
+- Register
+- Login
+- Sending email (nodemailer)
+- Webapi pokemon (https://pokeapi.co/)
+- Setting up database
