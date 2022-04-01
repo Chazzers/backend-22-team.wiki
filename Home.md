@@ -261,11 +261,15 @@ async function onPostLogin(req, res) {
 * https://codepen.io/pen/
 * https://id.heroku.com/
 * https://stackoverflow.com/
+* https://pokeapi.co/
+* https://nodemailer.com/
+
 
 ### Documentation used:
 * https://expressjs.com/en/api.html
 * https://www.npmjs.com/package/bcrypt
 * https://www.npmjs.com/package/express-handlebars
+* https://www.npmjs.com/package/node-fetch
 
 ### Youtube:
 * https://www.youtube.com/watch?v=MxfxiR8TVNU&ab_channel=JonnyKalambay
