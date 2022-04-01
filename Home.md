@@ -12,12 +12,11 @@ This project is about finding a partner with the same interest in starter Pokemo
 ***
 
 ## Things I would like to do when continuing this project:
-* Showing the actual matches of people that got the same interest in starter pokemon.
 * Adding an image as profile picture.
 * Make a logout.
 * Changing your pokemon (once every couple of days).
 
-## Front-End -> Mark
+## Front-End 
 * Check to see if the passwords are the same.
 ```javascript
 const password = document.getElementById('password')
@@ -73,7 +72,7 @@ function blur(e) {
 
 ```
 
-Webapi used: https://pokeapi.co/ -> Mark
+Webapi used: https://pokeapi.co/
 ```javascript
 const fetch = require('node-fetch')
 async function onRegister(req, res) {
